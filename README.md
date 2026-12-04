@@ -48,8 +48,7 @@ binary, then asserts the `xurl` CLI in the npm global bin and that it runs
   postinstall `run:` step, the `check:` assertions) and the embedded
   `xurl-skill:` skill entity.
 - `package.json` — pins the `@xdevplatform/xurl` npm package.
-- `CHANGELOG/` — per-CalVer release history.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
